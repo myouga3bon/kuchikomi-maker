@@ -308,7 +308,7 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
       <span class="letter">A</span>
       <span>
         <strong><span class="cl">Googleアカウントを</span><br><span class="cl">持っていない・</span><span class="cl">わからない</span></strong>
-        <small><span class="cl">アカウントを作ってから、</span><span class="cl">口コミを書きます</span></small>
+        <small><span class="cl">アカウントを作ってから、</span><span class="cl">口コミをお願いいたします</span></small>
       </span>
       <span class="arrow" aria-hidden="true">›</span>
     </button>
@@ -316,13 +316,11 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
       <span class="letter">B</span>
       <span>
         <strong><span class="cl">Googleアカウントを</span><br><span class="cl">持っている</span></strong>
-        <small>そのまま口コミを書きます</small>
+        <small>そのまま口コミをお願いいたします</small>
       </span>
       <span class="arrow" aria-hidden="true">›</span>
     </button>
   </nav>
-
-  <p class="check"><b>持っているか見分ける方法：</b>Googleマップのアプリを開いて、右上の丸いアイコンに写真や頭文字が出ていれば、すでにアカウントがあります。人の形のマークだけの場合は A から始めてください。</p>
 
   <!-- Part A -->
   <section class="part" id="a" hidden>
@@ -586,6 +584,7 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
     document.title = '口コミのお願いと方法｜学習空間 ' + n + '教室';
     document.getElementById('reviewLink').href = u;
     guide.hidden = false;
+    fitLogo();
     return;
   }
   maker.hidden = false;
@@ -604,6 +603,18 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
     this.textContent = 'コピーしました';
   });
 })();
+
+/* 教室名が長くてもロゴの枠に必ず収める */
+function fitLogo() {
+  var sign = document.querySelector('.logo-sign'), name = document.getElementById('logoName'), tiles = document.querySelector('.logo-tiles');
+  if (!sign || !name || sign.closest('[hidden]')) return;
+  name.style.fontSize = ''; for (var k = 0; k < tiles.children.length; k++) tiles.children[k].style.fontSize = '';
+  var size = parseFloat(getComputedStyle(name).fontSize), min = 9;
+  while (sign.scrollWidth > sign.clientWidth + 0.5 && size > min) { size -= 1; name.style.fontSize = size + 'px'; }
+  if (sign.scrollWidth > sign.clientWidth + 0.5) { var sp = tiles.children, f = parseFloat(getComputedStyle(sp[0]).fontSize); while (sign.scrollWidth > sign.clientWidth + 0.5 && f > 8) { f -= 1; for (var i = 0; i < sp.length; i++) sp[i].style.fontSize = f + 'px'; } }
+}
+window.addEventListener('load', fitLogo); window.addEventListener('resize', fitLogo);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitLogo);
 </script>
 </body>
 </html>
