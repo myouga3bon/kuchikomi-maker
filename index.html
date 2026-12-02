@@ -239,6 +239,11 @@ footer .school-unused { margin-top: 12px; font-family: var(--font-display); font
 footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--muted); line-height: 1.8; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 
+.readfirst { margin-top: 10px; font-weight: 700; color: var(--sky); font-size: 16px; line-height: 1.8; }
+.startbox { margin-top: 18px; padding: 16px; border: 2px solid var(--accent); border-radius: 14px; background: var(--soft); display: grid; gap: 10px; text-align: center; }
+.startlead { font-family: var(--font-display); font-weight: 700; font-size: 17px; }
+.startnote { font-size: 14px; color: var(--muted); line-height: 1.7; }
+
 /* maker */
 .mkform { display: grid; gap: 18px; margin-top: 18px; }
 .mkform label { display: grid; gap: 6px; font-weight: 700; font-size: 16px; }
@@ -328,18 +333,11 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
       <span class="tag">パート A</span>
       <h2>Googleアカウントを作る</h2>
       <p>すでにお持ちの方は、このパートは飛ばして B へ進んでください。</p>
+      <p class="readfirst"><span class="cl">手順をお読みいただいた後、</span><span class="cl">いちばん下の</span><span class="cl">作成ボタンを押してください。</span></p>
     </div>
     <ol class="steps">
-      <li class="step" id="a1">
-        <div class="num">1</div>
-        <div class="body">
-          <h3>作成ページを開く</h3>
-          <p>下のボタンを押すと、アカウント作成の画面が開きます。</p>
-          <a class="go" href="https://accounts.google.com/signup" target="_blank" rel="noopener">アカウント作成ページを開く</a>
-        </div>
-      </li>
       <li class="step" id="a2">
-        <div class="num">2</div>
+        <div class="num">1</div>
         <div class="body">
           <h3>名前・生年月日・性別を入力する</h3>
           <p class="ast"><span class="sky">ニックネームでだいじょうぶです。</span>本名にする必要はありません。この名前は、口コミを読む人に見えます。</p>
@@ -347,7 +345,7 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
         </div>
       </li>
       <li class="step" id="a3">
-        <div class="num">3</div>
+        <div class="num">2</div>
         <div class="body">
           <h3>メールアドレス（Gmail）を決める</h3>
           <ul>
@@ -356,14 +354,14 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
         </div>
       </li>
       <li class="step" id="a4">
-        <div class="num">4</div>
+        <div class="num">3</div>
         <div class="body">
           <h3>パスワードを決める</h3>
           <p>8文字以上で、英字と数字を混ぜて入力し、<span class="btn">次へ</span> を押します。</p>
         </div>
       </li>
       <li class="step" id="a5">
-        <div class="num">5</div>
+        <div class="num">4</div>
         <div class="body">
           <h3>電話番号の画面が出たとき</h3>
           <p>電話番号の入力画面が出たら、スマホの番号を入れます。SMSで届く6桁の数字を入力して <span class="btn">確認</span> を押します。</p>
@@ -372,13 +370,18 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
         </div>
       </li>
       <li class="step" id="a6">
-        <div class="num">6</div>
+        <div class="num">5</div>
         <div class="body">
           <h3>内容を確認して同意する</h3>
           <p>入力した内容を確認して <span class="btn">次へ</span>。最後に、画面の下までスクロールして <span class="btn">同意する</span> を押すと完了です。</p>
         </div>
       </li>
     </ol>
+    <div class="startbox">
+      <p class="startlead"><span class="cl">下のボタンを</span><span class="cl">押してください</span></p>
+      <a class="go" href="https://accounts.google.com/signup" target="_blank" rel="noopener">アカウント作成ページを開く</a>
+      <p class="startnote"><span class="cl">作成終了後、</span><span class="cl">この画面にもどって</span><span class="cl">パートBへお進みください</span></p>
+    </div>
   </section>
 
   <!-- Part B -->
