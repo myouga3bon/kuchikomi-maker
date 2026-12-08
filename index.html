@@ -268,6 +268,9 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
 .hideguide p.ast { font-size: 15px; line-height: 1.8; }
 .hg-sub { font-size: 16px; line-height: 1.8; }
 .hg-list { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; font-size: 16px; line-height: 1.8; }
+.qa { margin-top: 28px; display: grid; gap: 0; }
+.qa-title { font-family: var(--font-display); font-size: 22px; font-weight: 900; color: var(--ink); padding-bottom: 6px; border-bottom: 3px solid var(--accent); }
+.qa .morebtn:first-of-type { margin-top: 14px; }
 </style>
 
 </head>
@@ -311,7 +314,6 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
       <li><span class="pill maybe">出たとき</span><span><b>電話番号</b><span class="safe"><span class="lab">電話番号について</span><span class="cl">登録時の本人確認のみで</span><span class="cl">使用します。</span> <span class="cl">AIなどによるウソの</span><span class="cl">書き込みではないことの</span><span class="cl">証明のためです。</span></span><span class="ast"><span class="cl">教室や口コミを読む人には</span><span class="cl">伝わりません。</span></span></span></li>
       <li><span class="pill no">不要</span><span><span class="cl">住所／支払い情報（カード等）／</span><span class="cl">身分証・マイナンバー／</span><span class="cl">プロフィール写真／</span><span class="cl">再設定用メール</span></span></li>
     </ul>
-    <p class="ast"><span class="cl">口コミを読む人に見えるのは、</span><span class="cl">名前と口コミの内容だけです。</span><span class="cl">お子さまのフルネームや</span><span class="cl">学校名は書かなくて大丈夫です。</span></p>
     <button type="button" class="closebtn" id="privclose">とじる</button>
   </section>
 
@@ -421,8 +423,42 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
   </section>
 
   <!-- Tips -->
+
+
+
+  <!-- FAQ -->
+
+  <!-- Q&A -->
+  <div class="qa">
+  <h2 class="qa-title">Q＆A</h2>
+  <button type="button" class="morebtn" id="tipsbtn" aria-expanded="false" aria-controls="tips">
+    <strong>①書き方のヒント</strong>
+    <span>何を書けばいいか迷ったときは、こちらを押してください</span>
+  </button>
+  <section class="part sub" id="tips" hidden>
+    <p class="lead" style="margin-bottom:12px">次の中から、思いついたものを1つ2つ書くだけで十分です。ありのままの感想をお願いします。</p>
+    <ul class="tips">
+      <li><b>通い始めたきっかけ</b>どんなことで困っていて、この教室を選んだか。</li>
+      <li><b>教室の雰囲気や先生</b>教え方、声かけ、通いやすさなどで感じたこと。</li>
+      <li><b>お子さま・ご自身の変化</b>勉強への向き合い方、成績、学校での様子など。</li>
+      <li><b>こんな方に向いていると思う点</b>同じ悩みをもつ方が知りたいこと。</li>
+    </ul>
+  </section>
+
+  <button type="button" class="morebtn" id="legalbtn" aria-expanded="false" aria-controls="legalguide">
+    <strong>②口コミをご依頼することはだいじょうぶ？</strong>
+    <span id="legalstate">こちらを押してください</span>
+  </button>
+  <section class="hideguide" id="legalguide" hidden>
+    <h3 class="hg-title">口コミのお願いと、法律・ルール</h3>
+    <p class="hg-lead">お客様に口コミをお願いすること自体は、問題ありません。Googleも、リンクやQRコードでお願いすることを認めています。</p>
+    <p class="hg-lead">ただし、「星5で」「よい内容で」など、書く内容を指定することは禁じられています。</p>
+    <p class="ast">Googleのルールでは、特典と引きかえの口コミは禁止されています。また、2023年10月からの景品表示法（ステマ規制）でも、お礼を渡して高評価を募る行為は、広告として規制の対象になります。実際に、割引と引きかえに高評価を募った医療機関に、措置命令が出た例があります。</p>
+    <p class="ast">この説明は一般的な情報で、法律の専門家による判断ではありません。</p>
+  </section>
+
   <button type="button" class="morebtn" id="hidebtn" aria-expanded="false" aria-controls="hideguide">
-    <strong>以前書いた別の口コミを見られないようにしたい</strong>
+    <strong>③以前書いた口コミを見られたくない場合</strong>
     <span id="hidestate">こちらを押してください</span>
   </button>
   <section class="hideguide" id="hideguide" hidden>
@@ -452,41 +488,8 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
     <p class="ast">画面の表示は、機種やアプリのバージョンによって少し違います。「制限付きプロフィール」が見あたらないときは、「プロフィールに投稿を表示」などの項目をオフにしてください。</p>
   </section>
 
-  <button type="button" class="morebtn" id="legalbtn" aria-expanded="false" aria-controls="legalguide">
-    <strong>口コミをお願いすることは、法律上だいじょうぶ？</strong>
-    <span id="legalstate">こちらを押してください</span>
-  </button>
-  <section class="hideguide" id="legalguide" hidden>
-    <h3 class="hg-title">口コミのお願いと、法律・ルール</h3>
-    <p class="hg-lead">お客様に口コミをお願いすること自体は、問題ありません。Googleも、リンクやQRコードでお願いすることを認めています。</p>
-    <p class="hg-sub">ただし、次のことはしてはいけません。</p>
-    <ul class="hg-list">
-      <li><b>お礼の品や割引と引きかえに</b>、口コミを書いてもらうこと</li>
-      <li><b>「星5で」「よい内容で」</b>など、書く内容を指定すること</li>
-    </ul>
-    <p class="hg-sub">そのため、口コミを書いてくださった方への特典や、内容のお願いはしていません。</p>
-    <p class="hg-sub">ご自身の体験を、感じたままに書いてください。</p>
-    <p class="ast">Googleのルールでは、特典と引きかえの口コミは禁止されています。また、2023年10月からの景品表示法（ステマ規制）でも、お礼を渡して高評価を募る行為は、広告として規制の対象になります。実際に、割引と引きかえに高評価を募った医療機関に、措置命令が出た例があります。</p>
-    <p class="ast">この説明は一般的な情報で、法律の専門家による判断ではありません。</p>
-  </section>
-
-  <button type="button" class="morebtn" id="tipsbtn" aria-expanded="false" aria-controls="tips">
-    <strong>書き方のヒント</strong>
-    <span>何を書けばいいか迷ったときは、こちらを押してください</span>
-  </button>
-  <section class="part sub" id="tips" hidden>
-    <p class="lead" style="margin-bottom:12px">次の中から、思いついたものを1つ2つ書くだけで十分です。ありのままの感想をお願いします。</p>
-    <ul class="tips">
-      <li><b>通い始めたきっかけ</b>どんなことで困っていて、この教室を選んだか。</li>
-      <li><b>教室の雰囲気や先生</b>教え方、声かけ、通いやすさなどで感じたこと。</li>
-      <li><b>お子さま・ご自身の変化</b>勉強への向き合い方、成績、学校での様子など。</li>
-      <li><b>こんな方に向いていると思う点</b>同じ悩みをもつ方が知りたいこと。</li>
-    </ul>
-  </section>
-
-  <!-- FAQ -->
   <button type="button" class="morebtn" id="faqbtn" aria-expanded="false" aria-controls="faq">
-    <strong>困ったとき</strong>
+    <strong>④そのほか困ったとき</strong>
     <span>よくある質問は、こちらを押してください</span>
   </button>
   <section class="part sub" id="faq" hidden>
@@ -513,7 +516,7 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
       </details>
     </div>
   </section>
-
+  </div>
   <footer>
     <p>画面の表示は、機種やアプリのバージョンによって少し違うことがあります。<br>わからないところは、教室にお声がけください。</p>
   </footer>
