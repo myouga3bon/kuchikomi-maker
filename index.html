@@ -266,6 +266,8 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
 .hideguide .step { padding: 12px 14px; align-items: center; }
 .hideguide .body p { font-size: 16px; line-height: 1.8; }
 .hideguide p.ast { font-size: 15px; line-height: 1.8; }
+.hg-sub { font-size: 16px; line-height: 1.8; }
+.hg-list { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; font-size: 16px; line-height: 1.8; }
 </style>
 
 </head>
@@ -310,36 +312,6 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
       <li><span class="pill no">不要</span><span><span class="cl">住所／支払い情報（カード等）／</span><span class="cl">身分証・マイナンバー／</span><span class="cl">プロフィール写真／</span><span class="cl">再設定用メール</span></span></li>
     </ul>
     <p class="ast"><span class="cl">口コミを読む人に見えるのは、</span><span class="cl">名前と口コミの内容だけです。</span><span class="cl">お子さまのフルネームや</span><span class="cl">学校名は書かなくて大丈夫です。</span></p>
-    <button type="button" class="morebtn" id="hidebtn" aria-expanded="false" aria-controls="hideguide">
-      <strong>以前書いた他の口コミを非表示にする方法</strong>
-      <span id="hidestate">こちらを押してください</span>
-    </button>
-    <section class="hideguide" id="hideguide" hidden>
-      <h3 class="hg-title">「制限付きプロフィール」にする</h3>
-      <p class="hg-lead">設定すると、これまでに書いた他のお店などの口コミが、他の人から見えなくなります。</p>
-      <ol class="steps hg-steps">
-        <li class="step">
-          <div class="num">1</div>
-          <div class="body"><p>Googleマップのアプリを開き、<b>右上の自分のアイコン</b>（プロフィール写真）を押します。</p></div>
-        </li>
-        <li class="step">
-          <div class="num">2</div>
-          <div class="body"><p><span class="btn">設定</span> を押します。</p></div>
-        </li>
-        <li class="step">
-          <div class="num">3</div>
-          <div class="body"><p><span class="btn">位置情報とプライバシー</span> を押し、画面を少し下へ動かします。</p></div>
-        </li>
-        <li class="step">
-          <div class="num">4</div>
-          <div class="body"><p><span class="btn">制限付きプロフィール</span> を<b>オン</b>にします。</p></div>
-        </li>
-      </ol>
-      <p class="ast">口コミそのものは消えません。書いたお店のページには、これまでどおり表示されます。</p>
-      <p class="ast">ご自身は、<span class="btn">投稿</span> → <span class="btn">クチコミ</span> から、いつでも見られます。</p>
-      <p class="ast">元にもどすときは、同じ場所でオフにします。</p>
-      <p class="ast">画面の表示は、機種やアプリのバージョンによって少し違います。「制限付きプロフィール」が見あたらないときは、「プロフィールに投稿を表示」などの項目をオフにしてください。</p>
-    </section>
     <button type="button" class="closebtn" id="privclose">とじる</button>
   </section>
 
@@ -449,6 +421,55 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
   </section>
 
   <!-- Tips -->
+  <button type="button" class="morebtn" id="hidebtn" aria-expanded="false" aria-controls="hideguide">
+    <strong>以前書いた別の口コミを見られないようにしたい</strong>
+    <span id="hidestate">こちらを押してください</span>
+  </button>
+  <section class="hideguide" id="hideguide" hidden>
+    <h3 class="hg-title">「制限付きプロフィール」にする</h3>
+    <p class="hg-lead">設定すると、これまでに書いた他のお店などの口コミが、他の人から見えなくなります。</p>
+    <ol class="steps hg-steps">
+      <li class="step">
+        <div class="num">1</div>
+        <div class="body"><p>Googleマップのアプリを開き、<b>右上の自分のアイコン</b>（プロフィール写真）を押します。</p></div>
+      </li>
+      <li class="step">
+        <div class="num">2</div>
+        <div class="body"><p><span class="btn">設定</span> を押します。</p></div>
+      </li>
+      <li class="step">
+        <div class="num">3</div>
+        <div class="body"><p><span class="btn">位置情報とプライバシー</span> を押し、画面を少し下へ動かします。</p></div>
+      </li>
+      <li class="step">
+        <div class="num">4</div>
+        <div class="body"><p><span class="btn">制限付きプロフィール</span> を<b>オン</b>にします。</p></div>
+      </li>
+    </ol>
+    <p class="ast">口コミそのものは消えません。書いたお店のページには、これまでどおり表示されます。</p>
+    <p class="ast">ご自身は、<span class="btn">投稿</span> → <span class="btn">クチコミ</span> から、いつでも見られます。</p>
+    <p class="ast">元にもどすときは、同じ場所でオフにします。</p>
+    <p class="ast">画面の表示は、機種やアプリのバージョンによって少し違います。「制限付きプロフィール」が見あたらないときは、「プロフィールに投稿を表示」などの項目をオフにしてください。</p>
+  </section>
+
+  <button type="button" class="morebtn" id="legalbtn" aria-expanded="false" aria-controls="legalguide">
+    <strong>口コミをお願いすることは、法律上だいじょうぶ？</strong>
+    <span id="legalstate">こちらを押してください</span>
+  </button>
+  <section class="hideguide" id="legalguide" hidden>
+    <h3 class="hg-title">口コミのお願いと、法律・ルール</h3>
+    <p class="hg-lead">お客様に口コミをお願いすること自体は、問題ありません。Googleも、リンクやQRコードでお願いすることを認めています。</p>
+    <p class="hg-sub">ただし、次のことはしてはいけません。</p>
+    <ul class="hg-list">
+      <li><b>お礼の品や割引と引きかえに</b>、口コミを書いてもらうこと</li>
+      <li><b>「星5で」「よい内容で」</b>など、書く内容を指定すること</li>
+    </ul>
+    <p class="hg-sub">そのため、口コミを書いてくださった方への特典や、内容のお願いはしていません。</p>
+    <p class="hg-sub">ご自身の体験を、感じたままに書いてください。</p>
+    <p class="ast">Googleのルールでは、特典と引きかえの口コミは禁止されています。また、2023年10月からの景品表示法（ステマ規制）でも、お礼を渡して高評価を募る行為は、広告として規制の対象になります。実際に、割引と引きかえに高評価を募った医療機関に、措置命令が出た例があります。</p>
+    <p class="ast">この説明は一般的な情報で、法律の専門家による判断ではありません。</p>
+  </section>
+
   <button type="button" class="morebtn" id="tipsbtn" aria-expanded="false" aria-controls="tips">
     <strong>書き方のヒント</strong>
     <span>何を書けばいいか迷ったときは、こちらを押してください</span>
@@ -575,14 +596,16 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
 })();
 
 (function () {
-  var hb = document.getElementById('hidebtn'), hg = document.getElementById('hideguide'), hs = document.getElementById('hidestate');
-  if (!hb) return;
-  hb.addEventListener('click', function () {
-    var open = hg.hidden;
-    hg.hidden = !open;
-    hb.setAttribute('aria-expanded', open ? 'true' : 'false');
-    hs.textContent = open ? 'とじるには、もう一度押してください' : 'こちらを押してください';
-    if (open) { hg.scrollIntoView({ block: 'start' }); }
+  [['hidebtn','hideguide','hidestate'],['legalbtn','legalguide','legalstate']].forEach(function (ids) {
+    var b = document.getElementById(ids[0]), g = document.getElementById(ids[1]), s = document.getElementById(ids[2]);
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var open = g.hidden;
+      g.hidden = !open;
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      s.textContent = open ? 'とじるには、もう一度押してください' : 'こちらを押してください';
+      if (open) { g.scrollIntoView({ block: 'start' }); }
+    });
   });
 })();
 
