@@ -188,6 +188,9 @@ h1 { font-size: min(34px, 5.4vw); font-weight: 900; white-space: nowrap; letter-
 .atbl .v { font-size: 15px; line-height: 1.75; padding: 2px 2px 10px; border-bottom: 1px solid var(--line); }
 .atbl .v:last-child { border-bottom: 0; }
 .em, .em .cl { font-weight: 900; color: var(--accent-ink); background: linear-gradient(transparent 55%, var(--mark) 55%); }
+.abox .bline { margin: 0; font-size: 15px; line-height: 1.9; }
+.abox .note { margin: 0; }
+.abox .go { margin: 0; }
 .part-title p { color: var(--muted); font-size: 15px; line-height: 1.7; }
 
 /* privacy summary */
@@ -360,13 +363,13 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
     </div>
     <div class="abox">
       <h3 class="abox-title">画面の案内どおりに、次の5つを入れます</h3>
-      <div class="aflow"><span class="s">名前</span><i>›</i><span class="s">Gmail</span><i>›</i><span class="s">パスワード</span><i>›</i><span class="s">電話番号</span><i>›</i><span class="s">同意</span></div>
+      <div class="aflow"><span class="s">❶名前</span><i>›</i><span class="s">❷Gmail</span><i>›</i><span class="s">❸パスワード</span><i>›</i><span class="s">❹電話番号</span><i>›</i><span class="s">❺同意</span></div>
       <div class="atbl">
-        <div class="k">名前など</div><div class="v"><span class="sky">ニックネームでだいじょうぶです。</span>この名前は、口コミを読む人に見えます。生年月日と性別は、他の人には表示されません。</div>
-        <div class="k">Gmail</div><div class="v"><span class="btn">自分のGmailアドレスを作成</span> を選び、半角の英数字で入力します。</div>
-        <div class="k">パスワード</div><div class="v">8文字以上で、英字と数字を混ぜて入力し、<span class="btn">次へ</span> を押します。</div>
-        <div class="k">電話番号</div><div class="v">SMSで届く6桁の数字を入力して <span class="btn">確認</span> を押します。<strong class="em">最初の本人確認のみに使います。</strong>「ほかのサービスでも使う」という案内が出たら、<span class="btn">スキップ</span> を選びます。</div>
-        <div class="k">同意</div><div class="v">入力した内容を確認して <span class="btn">次へ</span>。画面の下までスクロールして <span class="btn">同意する</span> を押すと完了です。</div>
+        <div class="k">❶名前など</div><div class="v"><span class="sky">ニックネームでだいじょうぶです。</span>この名前は、口コミを読む人に見えます。生年月日と性別は、他の人には表示されません。</div>
+        <div class="k">❷Gmail</div><div class="v"><span class="btn">自分のGmailアドレスを作成</span> を選び、半角の英数字で入力します。</div>
+        <div class="k">❸パスワード</div><div class="v">8文字以上で、英字と数字を混ぜて入力し、<span class="btn">次へ</span> を押します。</div>
+        <div class="k">❹電話番号</div><div class="v">SMSで届く6桁の数字を入力して <span class="btn">確認</span> を押します。<strong class="em">最初の本人確認のみに使います。</strong>「ほかのサービスでも使う」という案内が出たら、<span class="btn">スキップ</span> を選びます。</div>
+        <div class="k">❺同意</div><div class="v">入力した内容を確認して <span class="btn">次へ</span>。画面の下までスクロールして <span class="btn">同意する</span> を押すと完了です。</div>
       </div>
     </div>
     <div class="startbox">
@@ -382,25 +385,12 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
       <span class="tag">パート B</span>
       <h2>口コミを書く</h2>
     </div>
-    <ol class="steps">
-      <li class="step" id="b1">
-        <div class="num">1</div>
-        <div class="body">
-          <h3>Googleマップで教室を開く</h3>
-          <a class="go" id="reviewLink" href="#" target="_blank" rel="noopener">Googleマップで教室を開く</a>
-        </div>
-      </li>
-      <li class="step" id="b2">
-        <div class="num">2</div>
-        <div class="body">
-          <h3>口コミを書いて投稿する</h3>
-          <p>画面を少し下へスクロールして、<span class="btn">口コミ</span> のタブ、<span class="btn">口コミを書く</span> の順に押します。星を選び、感想を書いたら、<span class="btn">投稿</span> を押して完了です。</p>
-          <p class="note">ログインを求められたら、作ったアカウントでログインしてください。「口コミを書く」が見当たらないときは、星のマーク（★）を直接押しても書き始められます。</p>
-          <p class="ast">口コミは誰でも読めます。お子さまのフルネームや学校名など、個人が特定される内容は書かなくて大丈夫です。</p>
-        </div>
-      </li>
-    </ol>
-    <p class="goal">お時間いただき、ありがとうございました！<small>反映には数分から数日かかる場合があります。</small></p>
+    <div class="abox">
+      <a class="go" id="reviewLink" href="#" target="_blank" rel="noopener">Googleマップで教室を開く</a>
+      <p class="bline">「<span class="btn">口コミ</span> → <span class="btn">口コミを書く</span>」を押し、星を選んで感想を書き、<span class="btn">投稿</span> を押して完了です。</p>
+      <p class="note">ログインを求められたら、作ったアカウントでログインしてください。</p>
+    </div>
+    <p class="goal">お時間いただき、ありがとうございました！</p>
   </section>
 
   <!-- Tips -->
