@@ -449,8 +449,34 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
     <p class="ast">画面の表示は、機種やアプリのバージョンによって少し違います。「制限付きプロフィール」が見あたらないときは、「プロフィールに投稿を表示」などの項目をオフにしてください。</p>
   </section>
 
+  <button type="button" class="morebtn" id="nickbtn" aria-expanded="false" aria-controls="nickguide">
+    <strong>③自分の名前を後からニックネーム表示にしたいとき</strong>
+  </button>
+  <section class="hideguide" id="nickguide" hidden>
+    <h3 class="hg-title">表示名をニックネームにする</h3>
+    <p class="hg-lead">スマホのGoogleマップアプリでの設定手順です。</p>
+    <ol class="steps hg-steps">
+      <li class="step">
+        <div class="num">1</div>
+        <div class="body"><p>Googleマップアプリを開き、<b>右上のアカウントアイコン</b>をタップします。</p></div>
+      </li>
+      <li class="step">
+        <div class="num">2</div>
+        <div class="body"><p><span class="btn">プロフィール</span> ＞ <span class="btn">プロフィールを編集</span> を開きます。</p></div>
+      </li>
+      <li class="step">
+        <div class="num">3</div>
+        <div class="body"><p><span class="btn">投稿にカスタムの表示名と写真を使用する</span> に<b>チェックを入れ</b>ます。</p></div>
+      </li>
+      <li class="step">
+        <div class="num">4</div>
+        <div class="body"><p><b>ニックネーム</b>とプロフィール写真（イラストや画像）を設定して、<span class="btn">保存</span> をタップします。</p></div>
+      </li>
+    </ol>
+  </section>
+
   <button type="button" class="morebtn" id="faqbtn" aria-expanded="false" aria-controls="faq">
-    <strong>③そのほか困ったとき</strong>
+    <strong>④そのほか困ったとき</strong>
   </button>
   <section class="part sub" id="faq" hidden>
     <div class="faq">
@@ -474,21 +500,11 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
         <summary>名前が表示されるのが心配です</summary>
         <p>口コミには、アカウントの名前が表示されます。ニックネームで作成すれば、本名は出ません。作ったあとでも、Googleアカウントの設定から表示名を変えられます。</p>
       </details>
-      <details>
-        <summary>自分の名前を後からニックネーム表示にしたいとき</summary>
-        <p class="nk-lead">スマホのGoogleマップアプリでの設定手順です。</p>
-        <ol class="nk-steps">
-          <li><span class="nk-n">❶</span><span>Googleマップアプリを開き、<b>右上のアカウントアイコン</b>をタップします。</span></li>
-          <li><span class="nk-n">❷</span><span><span class="btn">プロフィール</span> ＞ <span class="btn">プロフィールを編集</span> を開きます。</span></li>
-          <li><span class="nk-n">❸</span><span><span class="btn">投稿にカスタムの表示名と写真を使用する</span> に<b>チェックを入れ</b>ます。</span></li>
-          <li><span class="nk-n">❹</span><span><b>ニックネーム</b>とプロフィール写真（イラストや画像）を設定して、<span class="btn">保存</span> をタップします。</span></li>
-        </ol>
-      </details>
     </div>
   </section>
 
   <button type="button" class="morebtn" id="legalbtn" aria-expanded="false" aria-controls="legalguide">
-    <strong>④口コミをお願いするのは法律的にOK？</strong>
+    <strong>⑤口コミをお願いするのは法律的にOK？</strong>
   </button>
   <section class="hideguide" id="legalguide" hidden>
     <h3 class="hg-title">口コミのお願いと、法律・ルール</h3>
@@ -578,7 +594,7 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
 })();
 
 (function () {
-  [['hidebtn','hideguide','hidestate'],['legalbtn','legalguide','legalstate']].forEach(function (ids) {
+  [['hidebtn','hideguide','hidestate'],['nickbtn','nickguide','nickstate'],['legalbtn','legalguide','legalstate']].forEach(function (ids) {
     var b = document.getElementById(ids[0]), g = document.getElementById(ids[1]);
     if (!b) return;
     b.addEventListener('click', function () {
