@@ -500,17 +500,14 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
         <summary>名前が表示されるのが心配です</summary>
         <p>口コミには、アカウントの名前が表示されます。ニックネームで作成すれば、本名は出ません。作ったあとでも、Googleアカウントの設定から表示名を変えられます。</p>
       </details>
+      <details>
+        <summary>口コミをお願いするのは法律的にOK？</summary>
+        <p>お客様に口コミをお願いすること自体は、問題ありません。<br>Googleも、口コミをお願いして増やすことを、むしろおすすめしています。</p>
+        <p>ただし、「星5で」「よい内容で」など、書く内容を指定することは禁じられています。</p>
+      </details>
     </div>
   </section>
 
-  <button type="button" class="morebtn" id="legalbtn" aria-expanded="false" aria-controls="legalguide">
-    <strong>⑤口コミをお願いするのは法律的にOK？</strong>
-  </button>
-  <section class="hideguide" id="legalguide" hidden>
-    <h3 class="hg-title">口コミのお願いと、法律・ルール</h3>
-    <p class="hg-lead">お客様に口コミをお願いすること自体は、問題ありません。<br>Googleも、口コミをお願いして増やすことを、むしろおすすめしています。</p>
-    <p class="hg-lead">ただし、「星5で」「よい内容で」など、書く内容を指定することは禁じられています。</p>
-  </section>
   </div>
   <footer>
     <p>ご不明な点は教室までお声がけください。</p>
@@ -594,7 +591,7 @@ footer { margin-top: 40px; text-align: center; font-size: 14px; color: var(--mut
 })();
 
 (function () {
-  [['hidebtn','hideguide','hidestate'],['nickbtn','nickguide','nickstate'],['legalbtn','legalguide','legalstate']].forEach(function (ids) {
+  [['hidebtn','hideguide','hidestate'],['nickbtn','nickguide','nickstate']].forEach(function (ids) {
     var b = document.getElementById(ids[0]), g = document.getElementById(ids[1]);
     if (!b) return;
     b.addEventListener('click', function () {
